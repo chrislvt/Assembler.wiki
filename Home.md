@@ -1,1 +1,1 @@
-Welcome to the Assembler wiki!
+В стадии разработки.
